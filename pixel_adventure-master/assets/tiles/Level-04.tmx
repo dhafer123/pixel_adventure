@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.0" orientation="orthogonal" renderorder="right-down" width="40" height="23" tilewidth="16" tileheight="16" infinite="0" nextlayerid="4" nextobjectid="67">
+ <tileset firstgid="1" source="Pixel Adventure.tsx"/>
+ <layer id="1" name="Background" width="40" height="23">
+  <data encoding="csv">
+24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,
+24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,
+24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,
+24,24,24,4,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,46,5,24,24,24,
+24,24,24,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,24,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,24,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,24,25,18,19,20,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,24,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,24,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,112,25,41,41,42,0,0,0,0,0,13,14,14,15,0,0,0,0,0,0,0,0,0,0,0,0,0,18,19,19,20,0,0,0,23,24,24,24,
+24,24,112,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,112,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,101,102,102,103,0,0,0,0,0,0,0,0,0,0,0,23,24,24,24,
+24,24,112,25,62,63,64,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,18,19,19,20,95,96,96,23,24,24,24,
+24,24,112,25,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,117,118,118,23,24,24,24,
+24,24,24,25,123,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,216,0,0,0,0,0,0,0,0,117,118,119,23,24,24,24,
+24,24,24,25,96,96,96,96,96,97,0,0,0,0,0,0,0,0,0,0,0,0,0,194,195,196,0,0,0,0,0,0,0,117,118,119,23,24,24,24,
+24,24,24,25,118,118,118,118,118,119,0,0,0,0,0,0,0,0,0,0,0,0,194,195,195,195,196,0,0,0,0,0,0,117,216,119,23,24,24,24,
+24,24,24,25,140,140,140,140,140,141,0,0,0,0,0,0,0,0,0,0,0,194,195,195,195,195,195,196,0,0,0,0,0,117,118,216,23,24,24,24,
+24,24,24,26,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,2,27,24,24,24,
+24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,
+24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,
+24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24,24
+</data>
+ </layer>
+ <objectgroup id="2" name="Spawnpoints">
+  <object id="1" name="Player" type="Player" x="129.132" y="224.036" width="31.6888" height="32.2352"/>
+  <object id="36" type="Saw" x="286.667" y="178" width="32" height="32">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="37" name="Cherries" type="Fruit" x="336" y="157.333" width="32" height="32"/>
+  <object id="38" name="Cherries" type="Fruit" x="368" y="157.333" width="32" height="32"/>
+  <object id="39" name="Cherries" type="Fruit" x="352" y="125.333" width="32" height="32"/>
+  <object id="40" type="Checkpoint" x="512.001" y="144.667" width="64" height="64"/>
+  <object id="43" name="Kiwi" type="Fruit" x="80" y="127.333" width="32" height="32"/>
+  <object id="47" name="Apple" type="Fruit" x="80" y="176" width="32" height="32"/>
+  <object id="48" name="Cherries" type="Fruit" x="79.3333" y="79.3333" width="32" height="32"/>
+  <object id="53" type="Spike" x="160.667" y="286" width="30.6667" height="17.3333">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="54" type="Spike" x="193.333" y="286.667" width="30.6667" height="16">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="55" type="Spike" x="226" y="286.667" width="30.6667" height="16.6667">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="56" type="Spike" x="258.667" y="286.667" width="30.6667" height="16">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="57" type="Spike" x="289.333" y="286.667" width="30.6667" height="16">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="61" type="Spike" x="450.667" y="285.333" width="30.6667" height="18.6667">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="62" type="Spike" x="482" y="286" width="30.6667" height="17.3333">
+   <properties>
+    <property name="isVertical" type="bool" value="true"/>
+    <property name="offNeg" type="float" value="4"/>
+    <property name="offPos" type="float" value="3"/>
+   </properties>
+  </object>
+  <object id="64" name="Next" type="Next" x="559.667" y="62.6667" width="16" height="17.3333"/>
+  <object id="65" name="Restart" type="Restart" x="544.334" y="62.6667" width="16" height="17.3333"/>
+  <object id="66" name="Previous" type="Previous" x="527" y="62.6667" width="16" height="17.3333"/>
+ </objectgroup>
+ <objectgroup id="3" name="Collisions">
+  <object id="19" x="47.6199" y="46.4839" width="16" height="272"/>
+  <object id="20" x="63.6199" y="46.4839" width="528" height="16"/>
+  <object id="21" x="575.62" y="62.4839" width="16" height="256"/>
+  <object id="22" x="62.9532" y="303.151" width="512" height="16"/>
+  <object id="23" x="63.6199" y="238.484" width="16" height="16"/>
+  <object id="24" x="64.1899" y="256.194" width="96" height="49.7099"/>
+  <object id="25" x="192.953" y="161.151" width="64" height="16"/>
+  <object id="26" x="335.62" y="191.817" width="64" height="14.6667"/>
+  <object id="28" type="Platform" x="463.62" y="208.484" width="64" height="16"/>
+  <object id="29" type="Platform" x="463.62" y="160.484" width="64" height="16"/>
+  <object id="30" type="Platform" x="64.7598" y="160.764" width="48" height="15.43"/>
+  <object id="31" type="Platform" x="64.1899" y="113.334" width="48" height="16"/>
+  <object id="32" type="Platform" x="63.6199" y="208.484" width="48" height="16"/>
+  <object id="33" x="527.62" y="206.484" width="48" height="96"/>
+  <object id="49" x="384" y="238" width="16" height="16"/>
+  <object id="50" x="368" y="256" width="46.6667" height="16"/>
+  <object id="51" x="352.667" y="272" width="79.3333" height="16"/>
+  <object id="52" x="336.667" y="288" width="110.667" height="16"/>
+ </objectgroup>
+</map>

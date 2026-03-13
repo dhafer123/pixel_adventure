@@ -1,0 +1,116 @@
+{
+    "Map/SizeTest": {
+        "height": 4300,
+        "width": 2
+    },
+    "activeFile": "Level-06.tmx",
+    "expandedProjectPaths": [
+        "."
+    ],
+    "file.lastUsedOpenFilter": "All Files (*)",
+    "fileStates": {
+        "Level-01.tmx": {
+            "expandedObjectLayers": [
+                2
+            ],
+            "scale": 2,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.25,
+                "y": 183.5
+            }
+        },
+        "Level-02.tmx": {
+            "scale": 1.7545312499999999,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.02849764003923,
+                "y": 184.09475465313028
+            }
+        },
+        "Level-03.tmx": {
+            "scale": 1.7545312499999999,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.02849764003923,
+                "y": 184.09475465313028
+            }
+        },
+        "Level-04.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.7545312499999999,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 320.02849764003923,
+                "y": 184.09475465313028
+            }
+        },
+        "Level-05.tmx": {
+            "scale": 1.7545312499999999,
+            "selectedLayer": 0,
+            "viewCenter": {
+                "x": 320.02849764003923,
+                "y": 184.09475465313028
+            }
+        },
+        "Level-06.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.7545312499999999,
+            "selectedLayer": 2,
+            "viewCenter": {
+                "x": 320.02849764003923,
+                "y": 184.09475465313028
+            }
+        },
+        "Level-07.tmx": {
+            "expandedObjectLayers": [
+                3,
+                2
+            ],
+            "scale": 1.7545312499999999,
+            "selectedLayer": 1,
+            "viewCenter": {
+                "x": 320.02849764003923,
+                "y": 184.09475465313028
+            }
+        },
+        "Pixel Adventure.tsx": {
+            "scaleInDock": 1
+        }
+    },
+    "last.imagePath": "C:/Users/Spellthorn/Desktop/pixel_adventure/assets/images/Terrain",
+    "map.height": 23,
+    "map.lastUsedFormat": "tmx",
+    "map.tileHeight": 16,
+    "map.tileWidth": 16,
+    "map.width": 40,
+    "openFiles": [
+        "Level-01.tmx",
+        "Level-02.tmx",
+        "Level-04.tmx",
+        "Level-05.tmx",
+        "Level-06.tmx",
+        "Level-07.tmx"
+    ],
+    "project": "Pixel Adventure.tiled-project",
+    "recentFiles": [
+        "Level-01.tmx",
+        "Level-02.tmx",
+        "Level-04.tmx",
+        "Level-05.tmx",
+        "Level-07.tmx",
+        "Level-06.tmx",
+        "Level-03.tmx"
+    ],
+    "tileset.lastUsedFormat": "tsx",
+    "tileset.tileSize": {
+        "height": 16,
+        "width": 16
+    }
+}
